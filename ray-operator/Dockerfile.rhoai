@@ -1,5 +1,5 @@
 # Build the manager binary - we don't have a registry ubi9 toolset for go1.24 yet
-FROM registry.redhat.io/ubi9/go-toolset@sha256:a2ad457dc7525635613d2355037239ca9bf4374ba3b59961d1cdaa4d5f1af7d8 AS builder
+FROM registry.redhat.io/ubi9/go-toolset@sha256:52315e9945ed5fb419d5f6325303373c4141277634a2791082fe4af52b437293 AS builder
 
 
 WORKDIR /workspace
